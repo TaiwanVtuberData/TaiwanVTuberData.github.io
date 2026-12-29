@@ -9,15 +9,17 @@
   width: 100%;
   height: auto;
   overflow: hidden;
-  max-height: 0; /* Initially, container is collapsed */
-  transition: max-height 1s ease-in-out; /* Smooth transition for max-height */
+  /* FIXME: css transition does not work for gif
+  /* max-height: 0; /* Initially, container is collapsed */
+  /* transition: max-height 1s ease-in-out; /* Smooth transition for max-height */
 }
 
 .image {
   max-height: 300px;
   width: 100%;
-  opacity: 0; /* Make image invisible initially */
-  transition: opacity 1s ease-in-out; /* Smooth fade-in effect */
+  /* FIXME: css transition does not work for gif
+  /* opacity: 0; /* Make image invisible initially */
+  /* transition: opacity 1s ease-in-out; /* Smooth fade-in effect */
 }
 
 .imageLoaded {
