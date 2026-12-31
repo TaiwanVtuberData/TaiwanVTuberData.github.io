@@ -7,16 +7,15 @@
 
 * 資料來源: <https://github.com/TaiwanVtuberData/TaiwanVTuberTrackingDataJson> 
 * 資料更新時間: 每日 
-  * 05:10
-  * 07:10
-  * 11:10
-  * 17:10
-  * 18:40
-  * 20:10
+  * 04:30
+  * 06:40
+  * 10:40
+  * 16:40
+  * 19:40
 
 ## VTuber 資料登載/更新/錯誤回報方式
 * 使用本 repository 的 [Issues 頁面](https://github.com/TaiwanVtuberData/TaiwanVtuberData.github.io/issues) 發 issue
-* 使用 [Google 表單](https://forms.gle/JCXvx2u1oku55K4t5)，可於 [回報記錄](https://github.com/TaiwanVtuberData/TaiwanVTuberData.github.io/discussions/190) 查看回報結果
+* 使用 [Google 表單](https://forms.gle/2zcUpmjDKaD5oycz8)，可於 [回報記錄](https://github.com/TaiwanVtuberData/TaiwanVTuberData.github.io/discussions/206) 查看回報結果
 
 ## CLI Commands
 
